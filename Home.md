@@ -16,7 +16,7 @@ Each production is the final project of the Digital Experience Lab, a semester-l
 
 ## Poster
 
-<img width="1120" height="1600" alt="Inseguendo Orlando, poster" src="https://github.com/user-attachments/assets/134b4c30-9611-4db2-9fd8-93d76637abc3" />
+<img width="480" height="auto" alt="Inseguendo Orlando, poster" src="https://github.com/user-attachments/assets/134b4c30-9611-4db2-9fd8-93d76637abc3" />
 
 
 ## Credits
